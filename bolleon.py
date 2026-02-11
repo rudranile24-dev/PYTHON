@@ -1,0 +1,2 @@
+isAllowed=True
+print(isAllowed)
